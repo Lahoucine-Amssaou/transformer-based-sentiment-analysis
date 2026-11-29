@@ -30,6 +30,18 @@ A pretrained Transformer model fine-tuned for binary sentiment classification.
 | TF-IDF + Logistic Regression | 79.01% | 80.68% |
 | DistilBERT | **90.60%** | **90.89%** |
 
+
+### Performance Visualization
+
+**Confusion Matrix – DistilBERT**
+
+![DistilBERT Confusion Matrix](results/confusion_matrix.png)
+
+**Model Comparison – TF-IDF vs DistilBERT**
+
+![Model Comparison](results/model_comparison.png)
+
+
 DistilBERT achieved an improvement of 11.58 percentage points in Accuracy and 10.21 percentage points in F1-score compared with the baseline.
 
 ## Project Structure
